@@ -1,27 +1,27 @@
-![Mateusz Trybuła — Software Engineer | Full-Stack & AI. Building practical, reliable and maintainable solutions.](./assets/banner.png)
+![Mateusz Trybuła, Software Engineer | Full-Stack & AI. Building practical, reliable and maintainable solutions.](./assets/banner.png)
 
 ## About me
 
-I've been building software professionally since 2021, with experience in digital banking and business applications.
+I've been writing software for a living since 2021, mostly in digital banking and business applications.
 
-My background is rooted in .NET and full-stack development, complemented by hands-on exploration of AI applications, integrations and automation.
+My home turf is .NET and full-stack development. On the side I build AI applications, integrations and automation.
 
-Outside of my professional work, I build independent products and run Mateusz Trybuła Software.
+After hours I make my own products and run Mateusz Trybuła Software.
 
-## Engineering mindset
+## How I work
 
 <table>
   <tr>
-    <td><strong>Architecture</strong><br />Pragmatism, maintainability, Clean Architecture and SOLID principles.</td>
-    <td><strong>Code quality</strong><br />Automated testing, code reviews and refactoring.</td>
+    <td><strong>Architecture</strong><br />I go for the simplest design that stays maintainable. Clean Architecture and SOLID are how I get there.</td>
+    <td><strong>Code quality</strong><br />Automated tests, code reviews and regular refactoring.</td>
   </tr>
   <tr>
-    <td><strong>Security</strong><br />Secure coding and security-conscious application design.</td>
-    <td><strong>Delivery</strong><br />API design, system integration and CI/CD.</td>
+    <td><strong>Security</strong><br />I write and design applications with security in mind from the start.</td>
+    <td><strong>Delivery</strong><br />I design APIs, connect systems and ship through CI/CD.</td>
   </tr>
 </table>
 
-**Currently developing:** practical experience with Domain-Driven Design (DDD) and Test-Driven Development (TDD).
+Right now I'm getting hands-on with Domain-Driven Design (DDD) and Test-Driven Development (TDD).
 
 ## Technology stack
 
@@ -41,11 +41,11 @@ Outside of my professional work, I build independent products and run Mateusz Tr
 
 <img src="./assets/badges/docker.png" alt="Docker" height="28" /> <img src="./assets/badges/github-actions.png" alt="GitHub Actions" height="28" /> <img src="./assets/badges/cloudflare.png" alt="Cloudflare" height="28" />
 
-## AI development & exploration
+## AI
 
-- **AI application development** — LLM integration, structured outputs, response validation, RAG and vector databases.
-- **Agentic systems** — prototyping AI agents, tool calling and voice agents.
-- **AI-assisted engineering** — development tools, automation and AI-powered workflows.
+- Building applications on top of LLMs: structured outputs, response validation, RAG and vector databases.
+- Prototyping agents, including tool calling and voice agents.
+- Using AI tools and automation in my own engineering workflow.
 
 <img src="./assets/badges/n8n.png" alt="n8n" height="28" />
 
@@ -63,12 +63,12 @@ Outside of my professional work, I build independent products and run Mateusz Tr
 
 ### CashPaws
 
-**Archived project · Limited archive planned**
+**Archived project**
 
-An independently developed personal finance application designed for household budgeting, recurring transactions, financial analytics and multi-currency management.
+A personal finance app I built on my own. It handles household budgeting, recurring transactions, financial analytics and multiple currencies.
 
 <img src="./assets/badges/react-native.png" alt="React Native" height="28" /> <img src="./assets/badges/expo.png" alt="Expo" height="28" /> <img src="./assets/badges/supabase.png" alt="Supabase" height="28" /> <img src="./assets/badges/sqlite.png" alt="SQLite" height="28" />
 
 ## Connect & collaborate
 
-[Website — mtrybula.com](https://mtrybula.com) · [LinkedIn](https://www.linkedin.com/in/mateusztrybula/)
+[mtrybula.com](https://mtrybula.com) · [LinkedIn](https://www.linkedin.com/in/mateusztrybula/)
