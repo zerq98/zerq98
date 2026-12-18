@@ -1,89 +1,74 @@
-# 👋 Hello, I'm Mateusz
+![Mateusz Trybuła — Software Engineer | Full-Stack & AI. Building practical, reliable and maintainable solutions.](./assets/banner.png)
 
-## 🚀 About Me
-I'm a passionate .NET developer with over 5 years of professional experience, specializing in building robust, scalable web applications.  
-As a fullstack developer, I have a strong background in both backend (C#, .NET, Azure, SQL) and frontend (React, Angular, TypeScript, Next.js) technologies.  
-I enjoy delivering end-to-end solutions, working across the entire development lifecycle, and constantly expanding my skillset with new frameworks, cloud services, and devops tools.
+## About me
 
-## 🛠️ Tech Stack
+I've been building software professionally since 2021, with experience in digital banking and business applications.
 
-### Languages
-![C#](https://img.shields.io/badge/c%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/sql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+My background is rooted in .NET and full-stack development, complemented by hands-on exploration of AI applications, integrations and automation.
 
-### Frameworks & Libraries
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Blazor](https://img.shields.io/badge/blazor-5C2D91?style=for-the-badge&logo=blazor&logoColor=white)
-![Angular](https://img.shields.io/badge/angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/react-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-593d88?style=for-the-badge&logo=redux&logoColor=white)
+Outside of my professional work, I build independent products and run Mateusz Trybuła Software.
 
-### Databases
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-07405e?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+## Engineering mindset
 
-### Tools & DevOps
-![Docker](https://img.shields.io/badge/docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/gitlab%20CI-181717?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jenkins](https://img.shields.io/badge/jenkins-2C5263?style=for-the-badge&logo=jenkins&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Webpack](https://img.shields.io/badge/webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
-![Jira](https://img.shields.io/badge/jira-0A0FFF?style=for-the-badge&logo=jira&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Make](https://img.shields.io/badge/make-000000?style=for-the-badge&logo=gnubash&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-F26611?style=for-the-badge&logo=n8n&logoColor=white)
+<table>
+  <tr>
+    <td><strong>Architecture</strong><br />Pragmatism, maintainability, Clean Architecture and SOLID principles.</td>
+    <td><strong>Code quality</strong><br />Automated testing, code reviews and refactoring.</td>
+  </tr>
+  <tr>
+    <td><strong>Security</strong><br />Secure coding and security-conscious application design.</td>
+    <td><strong>Delivery</strong><br />API design, system integration and CI/CD.</td>
+  </tr>
+</table>
 
-### Cloud & Hosting
-![Azure](https://img.shields.io/badge/azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-039BE5?style=for-the-badge&logo=firebase)
-![Vercel](https://img.shields.io/badge/vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![OVH](https://img.shields.io/badge/ovh-123F6D?style=for-the-badge&logo=ovh&logoColor=white)
+**Currently developing:** practical experience with Domain-Driven Design (DDD) and Test-Driven Development (TDD).
 
----
+## Technology stack
 
-## 💼 Job History
+### Languages & runtimes
 
-**Freelancer**  
-*Software Developer* | *2020–Present*  
+<img src="./assets/badges/csharp.png" alt="C#" height="28" /> <img src="./assets/badges/dotnet.png" alt=".NET" height="28" /> <img src="./assets/badges/typescript.png" alt="TypeScript" height="28" /> <img src="./assets/badges/javascript.png" alt="JavaScript" height="28" /> <img src="./assets/badges/nodejs.png" alt="Node.js" height="28" />
 
-**PKO BP SA**  
-*Software Developer* | *2023–Present*  
-Worked on digital banking products, fullstack development with .NET and modern web technologies.
+### Web & mobile
 
-**DPS Software**  
-*Software Developer* | *2021–2023*  
-Built business applications using .NET stack and contributed to both backend and frontend solutions.
+<img src="./assets/badges/react.png" alt="React" height="28" /> <img src="./assets/badges/nextjs.png" alt="Next.js" height="28" /> <img src="./assets/badges/astro.png" alt="Astro" height="28" /> <img src="./assets/badges/react-native.png" alt="React Native" height="28" /> <img src="./assets/badges/expo.png" alt="Expo" height="28" />
 
----
+### Data & backend services
 
-## 📊 GitHub Stats
-![](https://github-readme-streak-stats.herokuapp.com/?user=zerq98&theme=merko&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=zerq98&theme=merko&hide_border=false&layout=compact)
+<img src="./assets/badges/sql-server.png" alt="SQL Server" height="28" /> <img src="./assets/badges/postgresql.png" alt="PostgreSQL" height="28" /> <img src="./assets/badges/supabase.png" alt="Supabase" height="28" />
 
----
+### Infrastructure & delivery
 
-## 🔗 Links
-[![LinkedIn](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)  
-[![Website](https://img.shields.io/badge/mtrybula.com-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://mtrybula.com)
+<img src="./assets/badges/docker.png" alt="Docker" height="28" /> <img src="./assets/badges/github-actions.png" alt="GitHub Actions" height="28" /> <img src="./assets/badges/cloudflare.png" alt="Cloudflare" height="28" />
 
-[![](https://visitcount.itsvg.in/api?id=zerq98&icon=0&color=3)](https://visitcount.itsvg.in)
+## AI development & exploration
 
----
+- **AI application development** — LLM integration, structured outputs, response validation, RAG and vector databases.
+- **Agentic systems** — prototyping AI agents, tool calling and voice agents.
+- **AI-assisted engineering** — development tools, automation and AI-powered workflows.
 
-**Let’s connect and build something great!**
+<img src="./assets/badges/n8n.png" alt="n8n" height="28" />
+
+## Certifications & professional development
+
+| Credential | Organization |
+| --- | --- |
+| ElevenAgents Certified Partner Deployment Engineer | ElevenLabs · 2026 |
+| Claude Certified Architect – Foundations | Anthropic · 2026 |
+| PartnerU — API Expert, ChatGPT Expert, Codex Expert | OpenAI |
+| AI_devs 3 | AI_devs |
+| 10xDevs 1 | 10xDevs |
+
+## Selected project
+
+### CashPaws
+
+**Archived project · Limited archive planned**
+
+An independently developed personal finance application designed for household budgeting, recurring transactions, financial analytics and multi-currency management.
+
+<img src="./assets/badges/react-native.png" alt="React Native" height="28" /> <img src="./assets/badges/expo.png" alt="Expo" height="28" /> <img src="./assets/badges/supabase.png" alt="Supabase" height="28" /> <img src="./assets/badges/sqlite.png" alt="SQLite" height="28" />
+
+## Connect & collaborate
+
+[Website — mtrybula.com](https://mtrybula.com) · [LinkedIn](https://www.linkedin.com/in/mateusztrybula/)
